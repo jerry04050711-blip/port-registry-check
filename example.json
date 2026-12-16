@@ -1,0 +1,10 @@
+{
+  "ranges": [{"key": "demo", "start": 46000, "end": 46004, "entry_kind": "listen"}],
+  "forbidden": [{"port": 46004, "reason": "sample rule"}],
+  "exceptions": [],
+  "ports": [
+    {"port": 46000, "kind": "listen", "status": "active", "owner": "Alpha", "project_path": "/sample/Alpha", "note": "example only"},
+    {"port": 46001, "kind": "listen", "status": "reserved", "owner": "Beta", "project_path": "/sample/Beta"},
+    {"port": 46002, "kind": "listen", "status": "retired", "owner": "Gamma", "project_path": "/sample/Gamma"}
+  ]
+}
